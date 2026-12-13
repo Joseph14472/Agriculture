@@ -1,6 +1,5 @@
 import { useState } from "react";
-import "./style.css";
-
+import "./App.css";
 const GALLERY_ITEMS = [
   {
     src: "/images/bb.jpg",

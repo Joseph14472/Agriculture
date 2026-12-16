@@ -180,3 +180,50 @@ th {
 .gallery-item figcaption {
     padding: 14px;
 }
+/* Dark text inside white/light gallery cards */
+.gallery-card,
+.gallery-item,
+.card {
+  background-color: #ffffff;
+  color: #1b2e20;
+}
+
+.gallery-card p,
+.gallery-card span,
+.gallery-card li,
+.gallery-item p,
+.gallery-item span,
+.gallery-item li,
+.card p,
+.card span,
+.card li {
+  color: #26382b;
+}
+/* Fix unreadable light text inside white cards across the site */
+[class*="card"],
+[class*="gallery"] > div,
+[class*="grid"] > div {
+  background-color: #ffffff !important;
+  color: #1f2d24 !important;
+}
+
+[class*="card"] h2,
+[class*="card"] h3,
+[class*="gallery"] > div h2,
+[class*="gallery"] > div h3,
+[class*="grid"] > div h2,
+[class*="grid"] > div h3 {
+  color: #1b5e20 !important;
+}
+
+[class*="card"] p,
+[class*="card"] strong,
+[class*="card"] span,
+[class*="gallery"] > div p,
+[class*="gallery"] > div strong,
+[class*="gallery"] > div span,
+[class*="grid"] > div p,
+[class*="grid"] > div strong,
+[class*="grid"] > div span {
+  color: #26382b !important;
+}

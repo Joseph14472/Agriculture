@@ -98,11 +98,11 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 14px;
-    background-color: #ffffff;
+    background-color:black;
 }
 
 th, td {
-    border: 1px solid #cbd5e1;
+    border: 1px solid #2c8367;
     padding: 10px 12px;
     text-align: left;
 }
@@ -225,5 +225,18 @@ th {
 [class*="grid"] > div p,
 [class*="grid"] > div strong,
 [class*="grid"] > div span {
+  color: #26382b !important;
+}
+/* Make Contact form labels and white form containers dark and readable */
+form,
+form label,
+label {
+  color: #1b5e20 !important;
+  font-weight: 600;
+}
+
+form p,
+form span,
+form div {
   color: #26382b !important;
 }
